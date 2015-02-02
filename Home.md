@@ -9,7 +9,7 @@ Run 'git help git' to display the help index.
 Run 'git help <command>' to display help for specific commands.
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase
-_$ git clone https://github.com/iamfeng/appSec_
+**_$ git clone https://github.com/iamfeng/appSec_**
 Cloning into 'appSec'...
 remote: Counting objects: 3, done.
 remote: Total 3 (delta 0), reused 3 (delta 0)
@@ -17,20 +17,20 @@ Unpacking objects: 100% (3/3), done.
 Checking connectivity... done.
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase
-_$ ls_
+**_$ ls_**
 AppTest  appSec
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase
-_$ cd appSec/_
+**_$ cd appSec/_**
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master)
 $ ls
 README.md
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master)
-_$ vim xiaorhu.txt_
+**_$ vim xiaorhu.txt_**
 
-_$ git status_
+**_$ git status_**
 On branch master
 Your branch is up-to-date with 'origin/master'.
 
@@ -42,7 +42,7 @@ Untracked files:
 nothing added to commit but untracked files present (use "git add" to track)
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master)
-_$ git add xiaorhu.txt_
+**_$ git add xiaorhu.txt_**
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master)
 $ git commit -am  "xiaori commit a file"
@@ -51,7 +51,7 @@ $ git commit -am  "xiaori commit a file"
  create mode 100644 xiaorhu.txt
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master)
-_$ git status_
+**_$ git status_**
 On branch master
 Your branch is ahead of 'origin/master' by 1 commit.
   (use "git push" to publish your local commits)
@@ -81,8 +81,8 @@ See 'git help config' and search for 'push.default' for further information.
 (the 'simple' mode was introduced in Git 1.7.11. Use the similar mode
 'current' instead of 'simple' if you sometimes use older versions of Git)
 
-_Username for 'https://github.com': huxiaori_
-_Password for 'https://huxiaori@github.com':_
+**_Username for 'https://github.com': huxiaori_**
+**_Password for 'https://huxiaori@github.com':_**
 Counting objects: 4, done.
 Delta compression using up to 4 threads.
 Compressing objects: 100% (2/2), done.
