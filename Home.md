@@ -24,7 +24,7 @@ xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase
 **_$ cd appSec/_**
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master)
-$ ls
+**$ ls**
 README.md
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master)
@@ -59,7 +59,7 @@ Your branch is ahead of 'origin/master' by 1 commit.
 nothing to commit, working directory clean
 
 xiaorhu@WIN-7V4G236984E ~/Desktop/GITBase/appSec (master)
-$ git push https://github.com/huxiaori/appSec.git
+_**$ git push https://github.com/huxiaori/appSec.git**_
 warning: push.default is unset; its implicit value is changing in
 Git 2.0 from 'matching' to 'simple'. To squelch this message
 and maintain the current behavior after the default changes, use:
